@@ -1,4 +1,4 @@
-Locations are spots you'd like to monitor. These are stored like agencies, although they're a lot more configurable.
+Locations are spots you'd like to monitor. These are stored like [agencies](https://github.com/TrevorBagels/PulsepointScraper/wiki/Agencies), although they're a lot more configurable.
 
 ## properties
 * **name** *(required)* - The name of the location. 
