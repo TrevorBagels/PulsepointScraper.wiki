@@ -1,1 +1,1 @@
-Events can be easily accessed and modified in the Events.py file. There's probably enough documentation in there for you to figure it out. You can use the Events module to do things like changing the way notifications work, which is the main reason I added it.
+Events can be easily accessed and modified in the `Events.py` file. There's probably enough documentation in there for you to figure it out. You can use the Events module to do things like changing the way notifications work, which is the main reason I added it.
