@@ -13,4 +13,4 @@ All of this is done in `config.json`
 * **scanInterval** - The default amount of time to wait between scans. 
 * **typeFilters** - Not implemented!
 * **agencies** - An array of options for different agencies. More info here.
-* **locations** - An array of the locations you would like to closely monitor. It's ideal that the selected agencies cover these places. More info here.
+* **locations** - An array of the locations you would like to closely monitor. It's ideal that the selected agencies cover these places. More info [here](https://github.com/TrevorBagels/PulsepointScraper/wiki/Agencies).
