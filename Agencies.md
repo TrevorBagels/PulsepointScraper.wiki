@@ -1,7 +1,7 @@
-An agency is basically a department or something that covers a specific area. Unfortunately, [PulsePoint](web.pulsepoint.org) doesn't cover the entire U.S, but there are some areas (like where I live) that they cover. The **agencies** part of the config file consists of an array containing the agencies to be scanned. Each agency is another object, with these properties:
+An agency is basically a department or something that covers a specific area. Unfortunately, [PulsePoint](https://web.pulsepoint.org) doesn't cover the entire U.S, but there are some areas (like where I live) that they cover. The **agencies** part of the config file consists of an array containing the agencies to be scanned. Each agency is another object, with these properties:
 
 ## properties
-* **name** *(required)* - The name of the agency to scan. This should match a valid agency name on the [PulsePoint website](web.pulsepoint.org).
+* **name** *(required)* - The name of the agency to scan. This should match a valid agency name on the [PulsePoint website](https://web.pulsepoint.org).
 * **scanInterval** - Overrides the default scan interval set by the configuration file, allowing you to prioritize certain agencies over others by scanning them more frequently.
 
 ## example
